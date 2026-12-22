@@ -1,0 +1,46 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Build and run Grove Motion",
+        "type": "process",
+        "command": "/bin/bash",
+        "args": [
+          "build.sh",
+          "run"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Test movie export",
+        "type": "process",
+        "command": "/bin/bash",
+        "args": [
+          "build.sh",
+          "test"
+        ],
+        "group": "test",
+        "problemMatcher": []
+      },
+      {
+        "label": "Generate AI video in terminal",
+        "type": "process",
+        "command": "/bin/bash",
+        "args": [
+          "Generate.command"
+        ],
+        "problemMatcher": []
+      }
+    ]
+  }
+}
